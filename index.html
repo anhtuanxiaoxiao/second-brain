@@ -2150,6 +2150,80 @@ body.gal #vsw .dsw button.on{background:#f5f1ea;color:#1c1b19}
 #home .hlg{white-space:nowrap}
 #home .hqb .aseg .acfg{flex:none!important;width:40px!important;min-width:40px}
 body #home .hqb button.p[type=submit][data-e=gpt],body.lin #home .hqb button.p[type=submit][data-e=gpt]{background:#10a37f!important;color:#fff!important;border-color:transparent!important}
+/* ===== v32: de nap, de hoc, de hieu ===== */
+/* o tren cung 2 che do */
+#home .hqm{flex:1 1 100%;display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:-2px 0 2px}
+#home .hqmt{display:inline-flex;gap:3px;padding:3px;border-radius:11px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16)}
+#home .hqmt button{font:inherit;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 14px;border:0;border-radius:8px;background:none;color:rgba(226,231,250,.7);cursor:pointer}
+#home .hqmt button .ico{width:17px;height:17px}
+#home .hqmt button.on{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+#home .hqmt button[data-hm=note].on{background:rgba(92,242,168,.16);color:#c9ffe4;box-shadow:inset 0 0 0 1px rgba(92,242,168,.4)}
+#home .hmt{font-size:12.5px;color:var(--faint,rgba(226,231,250,.55))}
+#home #hqSave{display:none!important}
+#home .hq[data-mode=note] .aseg{display:none}
+#home .hq[data-mode=note] .hqb{justify-content:flex-end}
+body #home .hqb button.p[type=submit][data-e=note],body.lin #home .hqb button.p[type=submit][data-e=note]{background:#5cf2a8!important;color:#06150d!important;border-color:transparent!important;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+body.gal #home .hqmt{border-radius:3px}body.gal #home .hqmt button{border-radius:2px}
+/* To-do trong: gon lai thanh 1 hang */
+#home .tdg:not(:has(li)){grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#home .tdg:not(:has(li)) .tq{min-height:0;padding:9px 10px}
+#home .tdg:not(:has(li)) .tqh small,#home .tdg:not(:has(li)) .tqh .c{display:none}
+#home .tdg:not(:has(li)) .te{font-size:12px;margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:760px){#home .tdg:not(:has(li)){grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* nut Huong dan */
+#home .hgd{font:inherit;font-size:13.5px;font-weight:500;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:9px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.04);color:var(--ink,#fff);cursor:pointer}
+#home .hgd:hover{background:rgba(255,255,255,.1)}
+@media (max-width:820px){#home .hgd span{display:none}#home .hgd{padding:0;width:40px;justify-content:center}}
+.askHero .aseg{flex-wrap:nowrap}.askHero .aseg .asl{display:none}.askHero .aseg .asg{flex:1}.askHero .aseg .asg button{flex:1;justify-content:center}
+/* man huong dan */
+#guide{z-index:93;background:rgba(5,6,8,.72);overflow-y:auto;overscroll-behavior:contain}
+body.lin.lt #guide .gw{filter:invert(1) hue-rotate(180deg)}
+#guide .gw{width:min(980px,calc(100vw - 24px));margin:min(6vh,48px) auto 32px;background:#101114;border:1px solid rgba(255,255,255,.14);border-radius:18px;color:#eef1fb;box-shadow:0 30px 90px rgba(0,0,0,.55);overflow:hidden}
+#guide .gh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:22px 24px 16px;border-bottom:1px solid rgba(255,255,255,.08)}
+#guide .gh small{display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.16em;font-weight:700;color:#8fb6ff}
+#guide .gh small .ico{width:16px;height:16px}
+#guide .gh h2{margin:6px 0 0;font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:-.02em}
+#guide .gx{width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:none;color:inherit;font-size:24px;cursor:pointer;flex:none}
+#guide .ggrid{display:grid;grid-template-columns:220px minmax(0,1fr)}
+#guide .gnav{display:flex;flex-direction:column;gap:2px;padding:14px 10px;border-right:1px solid rgba(255,255,255,.08)}
+#guide .gnav button{font:inherit;font-size:14px;text-align:left;display:flex;align-items:center;gap:10px;min-height:42px;padding:0 10px;border:0;border-radius:9px;background:none;color:rgba(226,231,250,.72);cursor:pointer}
+#guide .gnav button i{font-style:normal;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-size:12px;font-weight:700;background:rgba(255,255,255,.08);flex:none}
+#guide .gnav button.on{background:rgba(110,161,255,.14);color:#fff}
+#guide .gnav button.on i{background:#3b82f6;color:#fff}
+#guide .gbody{padding:20px 26px 22px;font-size:15.5px;line-height:1.65;min-height:420px;max-height:min(72vh,720px);overflow-y:auto}
+#guide .gl{margin:0 0 16px;font-size:16.5px;line-height:1.6}
+#guide h4{margin:22px 0 8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:rgba(226,231,250,.6)}
+#guide em{font-style:normal;color:#c9d8ff}
+#guide button[data-try]{font:inherit;font-size:13px;font-weight:600;min-height:34px;padding:0 12px;border-radius:8px;border:1px solid rgba(110,161,255,.45);background:rgba(110,161,255,.1);color:#cfe0ff;cursor:pointer;white-space:nowrap}
+#guide button[data-try]:hover{background:rgba(110,161,255,.2)}
+#guide .gflow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:6px}
+#guide .gflow div{background:#17181c;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px;position:relative}
+#guide .gflow b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#3b82f6;color:#fff;font-size:13px;margin-bottom:8px}
+#guide .gflow strong{display:block;font-size:15px}
+#guide .gflow span{display:block;font-size:13px;line-height:1.45;color:rgba(226,231,250,.65);margin-top:2px}
+#guide .gsteps{margin:0;padding:0;list-style:none;counter-reset:g}
+#guide .gsteps li{counter-increment:g;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+#guide .gsteps li:before{content:counter(g);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:700;background:rgba(255,255,255,.08)}
+#guide .gsteps li:last-child{border-bottom:0}
+#guide .gtime{display:flex;flex-direction:column;gap:8px}
+#guide .gt{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:14px;align-items:center;background:#17181c;border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px 14px}
+#guide .gt>div b{display:block;font-size:15px}#guide .gt small{font-size:12.5px;color:rgba(226,231,250,.55)}
+#guide .gt p{margin:0;font-size:14.5px;line-height:1.55}
+#guide .gtab{display:flex;flex-direction:column}
+#guide .gtab div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:14.5px}
+#guide .gtab div span:first-child{color:rgba(226,231,250,.75)}
+#guide .gtip{margin:16px 0 0;font-size:14px;line-height:1.55;background:rgba(92,242,168,.07);border:1px solid rgba(92,242,168,.28);border-radius:10px;padding:10px 12px}
+#guide .gkeys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px}
+#guide .gkeys div{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:14.5px}
+#guide kbd{font:inherit;font-size:12.5px;font-weight:700;min-width:30px;text-align:center;padding:4px 8px;border-radius:6px;background:#1f2127;border:1px solid rgba(255,255,255,.18);border-bottom-width:2px;white-space:nowrap}
+#guide .gul{margin:0;padding-left:1.2em}#guide .gul li{margin:6px 0;font-size:14.5px}
+#guide .gft{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+#guide .gft span{margin-right:auto;font-size:13px;color:rgba(226,231,250,.5)}
+#guide .gft button{font:inherit;font-size:14px;font-weight:600;min-height:42px;padding:0 16px;border-radius:9px;border:1px solid rgba(255,255,255,.2);background:none;color:#fff;cursor:pointer}
+#guide .gft button.p{background:#3b82f6;border-color:transparent}
+@media (max-width:760px){#guide .gw{margin:8px auto 16px;border-radius:14px}#guide .gh{padding:16px 16px 12px}#guide .ggrid{grid-template-columns:minmax(0,1fr)}#guide .gnav{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid rgba(255,255,255,.08);padding:8px 10px}#guide .gnav button{white-space:nowrap;flex:none}#guide .gbody{padding:16px;max-height:none;min-height:0}#guide .gflow{grid-template-columns:repeat(2,minmax(0,1fr))}#guide .gt{grid-template-columns:minmax(0,1fr)}#guide .gtab div{grid-template-columns:minmax(0,1fr) auto}#guide .gtab div span:first-child{grid-column:1/-1;font-size:13.5px}#guide .gsteps li{grid-template-columns:26px minmax(0,1fr)}#guide .gsteps li button{grid-column:2;justify-self:start}#guide .gkeys{grid-template-columns:minmax(0,1fr)}}
+
+@media (max-width:480px){body.lin #home .hhr .hmd,#home .hhr .hmd{display:none}#home .hh{gap:6px}}
 </style>
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
@@ -2216,9 +2290,9 @@ body #home .hqb button.p[type=submit][data-e=gpt],body.lin #home .hqb button.p[t
 
 <section class="panel glass" id="panel">
   <nav class="tabs" id="tabs">
-    <button class="tab on" data-tab="hom-nay">Today</button>
-    <button class="tab" data-tab="hoi-ho-so">Ask Brain</button>
-    <button class="tab" data-tab="nghien-cuu">Research &amp; Insights</button>
+    <button class="tab on" data-tab="hom-nay">Hôm nay</button>
+    <button class="tab" data-tab="hoi-ho-so">Hỏi não</button>
+    <button class="tab" data-tab="nghien-cuu">Nghiên cứu</button>
   </nav>
   <div class="pbody" id="pbody">
     <div class="view on" id="v-hom-nay"></div>
@@ -2235,12 +2309,12 @@ body #home .hqb button.p[type=submit][data-e=gpt],body.lin #home .hqb button.p[t
 <form class="capture glass" id="cap" autocomplete="off">
   <div class="cap-g" id="capG"></div>
   <div class="cap-row">
-    <textarea id="capT" rows="1" placeholder="Capture an idea, a decision, a thought…"></textarea>
+    <textarea id="capT" rows="1" placeholder="Ghi một ý, một quyết định, một suy nghĩ…"></textarea>
     <div id="capImg"></div>
     <label class="ibtn" for="file" title="Add a photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-8 8"/></svg></label>
     <input type="file" id="file" accept="image/*" hidden>
     <button type="button" class="ibtn" id="mic" title="Speak to capture" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
-    <button type="submit" class="send" id="sendBtn">✦ <span>Send to brain</span></button>
+    <button type="submit" class="send" id="sendBtn">✦ <span>Ghi vào não</span></button>
   </div>
   <div class="partial" id="partial"></div>
 </form>
@@ -2256,8 +2330,8 @@ body #home .hqb button.p[type=submit][data-e=gpt],body.lin #home .hqb button.p[t
 
 <div id="gframe"><i class="l"></i><i class="r"></i><i class="t"></i></div>
 <header id="gh"><div class="lg"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="14" cy="14" r="2.4" fill="currentColor"/><ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-28 14 14)"/><ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(32 14 14)" opacity=".55"/></svg>Second Brain</div><div class="ct" id="ghT">Galaxies</div>
-<nav><button class="lk" data-gt="hom-nay">Today</button><button class="lk" data-gt="hoi-ho-so">Ask Brain</button><button class="lk" data-gt="nghien-cuu">Insights</button><button class="mnu" data-gt="hom-nay">Menu</button><span class="vb"></span><button class="ic" id="ghK" aria-label="Command palette"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="17" height="17" rx="1"/><path d="M9 9h6v6H9z"/></svg></button></nav></header>
-<div id="gfl"><button id="gflB">Galaxies<span class="vb"></span><i></i></button></div>
+<nav><button class="lk" data-gt="hom-nay">Hôm nay</button><button class="lk" data-gt="hoi-ho-so">Hỏi não</button><button class="lk" data-gt="nghien-cuu">Nghiên cứu</button><button class="mnu" data-gt="hom-nay">Menu</button><span class="vb"></span><button class="ic" id="ghK" aria-label="Command palette"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="17" height="17" rx="1"/><path d="M9 9h6v6H9z"/></svg></button></nav></header>
+<div id="gfl"><button id="gflB">Thiên hà<span class="vb"></span><i></i></button></div>
 <div id="gbr"><button id="gCl" class="cl">Classic</button><span class="vb"></span><button id="gSnd" aria-label="Toggle sound"><i></i><i></i><i></i><i></i><i></i></button></div>
 <div class="gcp" id="gflP" role="dialog" aria-label="Choose a galaxy"><div class="gh"><span>Choose a galaxy</span><button class="gxx" aria-label="Close"><svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6"><path d="M2 2l12 12M14 2 2 14"/></svg></button></div><div class="rows" id="gflR"></div></div>
 <div class="gcp" id="gcard" role="dialog" aria-label="Galaxy"></div>
@@ -2280,11 +2354,11 @@ const IDS = {
 };
 const START = new Date("2026-11-11T00:00:00+07:00");
 const G = [
-  { id: "ban-than", name: "Self", color: "#ff6fa8", hint: "health, feelings, habits, myself" },
-  { id: "quan-he", name: "Relationships", color: "#ffb454", hint: "family, friends, the people around me" },
-  { id: "cong-viec", name: "Work", color: "#4fc3ff", hint: "THP, marketing, career, team" },
-  { id: "niem-tin", name: "Beliefs", color: "#b48cff", hint: "values, principles, point of view" },
-  { id: "hoc", name: "Learning & ideas", color: "#5cf2a8", hint: "books, knowledge, projects, new ideas" }
+  { id: "ban-than", name: "Bản thân", color: "#ff6fa8", hint: "sức khoẻ, cảm xúc, thói quen, chính mình" },
+  { id: "quan-he", name: "Quan hệ", color: "#ffb454", hint: "gia đình, bạn bè, người xung quanh" },
+  { id: "cong-viec", name: "Công việc", color: "#4fc3ff", hint: "THP, marketing, sự nghiệp, đội nhóm" },
+  { id: "niem-tin", name: "Niềm tin", color: "#b48cff", hint: "giá trị, nguyên tắc, quan điểm" },
+  { id: "hoc", name: "Học & ý tưởng", color: "#5cf2a8", hint: "sách, kiến thức, dự án, ý tưởng mới" }
 ];
 const GM = Object.fromEntries(G.map((g, i) => [g.id, { ...g, i }]));
 const TYPES = { "y-tuong": "Ý tưởng", "quyet-dinh": "Quyết định", "bai-hoc": "Bài học", "cau-hoi": "Câu hỏi", "niem-tin": "Niềm tin", "cam-xuc": "Cảm xúc", "ghi-chep": "Ghi chép", "nghien-cuu": "Nghiên cứu" };
@@ -2820,7 +2894,7 @@ function makeGalaxies() {
     const hit = new THREE.Mesh(new THREE.SphereGeometry(30, 10, 8), new THREE.MeshBasicMaterial({ visible: false })); hit.userData.g = gd.id; grp.add(hit);
     scene.add(grp);
     const lab = document.createElement("div"); lab.className = "glabel"; lab.style.color = gd.color;
-    lab.innerHTML = `<div class="n">${esc(gd.name)}</div><div class="c" data-c="${gd.id}">0 notes</div>`;
+    lab.innerHTML = `<div class="n">${esc(gd.name)}</div><div class="c" data-c="${gd.id}">0 ý</div>`;
     lab.onclick = () => flyToGalaxy(gd.id); $("#labels").appendChild(lab);
     W.galaxies.push({ id: gd.id, grp, disc, core, layer, hit, lab, color: gd.color });
   });
@@ -3174,7 +3248,7 @@ function renderLegend(nodes) {
   $("#lgRows").innerHTML = G.map((g, i) => { const c = cnt[g.id] || 0, pc = Math.round(c / tot * 100);
     return `<button class="lg-row" data-g="${g.id}"><span class="lg-dot" style="background:${g.color};box-shadow:0 0 10px ${g.color}"></span><span class="lg-name">${esc(g.name)}</span><span class="lg-n">${c}<em>${pc}%</em></span><span class="lg-bar"><i style="width:${c / mx * 100}%;background:linear-gradient(90deg,${g.color}55,${g.color});box-shadow:0 0 8px ${g.color};animation-delay:${i * .08}s"></i></span></button>`; }).join("");
   $("#lgRows").querySelectorAll(".lg-row").forEach(b => b.onclick = () => flyToGalaxy(b.dataset.g));
-  W.galaxies.forEach(gx => { const el = gx.lab.querySelector("[data-c]"); if (el) el.innerHTML = (cnt[gx.id] || 0) + " notes<span class=\"pc\">" + Math.round((cnt[gx.id] || 0) / tot * 100) + "%</span>"; });
+  W.galaxies.forEach(gx => { const el = gx.lab.querySelector("[data-c]"); if (el) el.innerHTML = (cnt[gx.id] || 0) + " ý<span class=\"pc\">" + Math.round((cnt[gx.id] || 0) / tot * 100) + "%</span>"; });
   if (glOK) setShareRings(cnt, tot);
 }
 const PCOL = ["#ff6fa8", "#ff8f6b", "#5cf2a8", "#ffb454", "#b48cff", "#4fc3ff", "#e8c37a"];
@@ -3236,7 +3310,7 @@ function renderHUD(nodes) {
   $("#minis").innerHTML = [[(brain.lessons || []).length || learned, "bài đã học"], [q, "bài soạn sẵn"], [Object.keys(tags).length, "chủ đề #"]].map(([v, l]) => `<div class="mini"><b>${v}</b><span>${l}</span></div>`).join("");
 }
 function renderCapG() {
-  const opts = [{ id: "auto", name: "Auto", color: "#7df3ff" }, ...G];
+  const opts = [{ id: "auto", name: "Tự xếp", color: "#7df3ff" }, ...G];
   $("#capG").innerHTML = opts.map(g => `<button type="button" class="gch ${capG === g.id ? "on" : ""}" data-g="${g.id}"><i style="background:${g.color}"></i>${esc(g.name)}</button>`).join("");
   $("#capG").querySelectorAll(".gch").forEach(b => b.onclick = () => { capG = b.dataset.g; renderCapG(); });
 }
@@ -4485,7 +4559,7 @@ setTimeout(a11y, 1200); setInterval(a11y, 15000);
 /* ===== v11 GALLERY ===== */
 const galOn = () => document.body.classList.contains("gal");
 (function galery() {
-  const pn = $("#panel"), tabN = { "hom-nay": "Today", "hoi-ho-so": "Ask Brain", "nghien-cuu": "Research & Insights" };
+  const pn = $("#panel"), tabN = { "hom-nay": "Hôm nay", "hoi-ho-so": "Hỏi não", "nghien-cuu": "Nghiên cứu" };
   let ready = false; setTimeout(() => ready = true, 3500);
   /* chữ gõ ở màn chào */
   (function () { const el = $("#wl"); if (!el || !galOn()) return; const t = "Welcome to\nKian's second brain"; let i = 0; const k = setInterval(() => { el.textContent = t.slice(0, ++i); if (i >= t.length) clearInterval(k); }, 55); })();
@@ -4507,7 +4581,7 @@ const galOn = () => document.body.classList.contains("gal");
     let d = "M" + pts[0][0] + "," + pts[0][1];
     for (let i = 1; i < pts.length; i++) { const a = pts[i - 1], b = pts[i], m = (a[0] + b[0]) / 2; d += " C" + m + "," + a[1] + " " + m + "," + b[1] + " " + b[0] + "," + b[1]; }
     const tot = bins.reduce((a, b) => a + b, 0);
-    return `<div class="gspark"><svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><path class="ar" d="${d} L${w},${h} L0,${h}Z"/><path class="ln" d="${d}" pathLength="1"/></svg><small><span>Last 12 weeks</span><span>${tot} new notes</span></small></div>`;
+    return `<div class="gspark"><svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><path class="ar" d="${d} L${w},${h} L0,${h}Z"/><path class="ln" d="${d}" pathLength="1"/></svg><small><span>12 tuần qua</span><span>${tot} new notes</span></small></div>`;
   }
   function gcard(id) {
     const g = GM[id]; if (!g) return; const ns = allNodes().filter(n => n.g === id), tot = allNodes().length || 1, share = Math.round(ns.length / tot * 100);
@@ -4536,7 +4610,7 @@ const galOn = () => document.body.classList.contains("gal");
   function floors() {
     const ns = allNodes(), cnt = {}; ns.forEach(n => cnt[n.g] = (cnt[n.g] || 0) + 1);
     const list = [...G].sort((a, b) => (cnt[b.id] || 0) - (cnt[a.id] || 0));
-    $("#gflR").innerHTML = `<button class="rw" data-h="1"><b>0</b><em style="font-style:normal">Whole universe</em><span>${ns.length} notes</span></button>` + list.map((g, i) => `<button class="rw" data-g="${g.id}"><b>${String(i + 1).padStart(2, "0")}</b><em style="font-style:normal"><i style="background:${g.color}"></i>${esc(g.name)}</em><span>${cnt[g.id] || 0} notes</span></button>`).join("");
+    $("#gflR").innerHTML = `<button class="rw" data-h="1"><b>0</b><em style="font-style:normal">Cả vũ trụ</em><span>${ns.length} ý</span></button>` + list.map((g, i) => `<button class="rw" data-g="${g.id}"><b>${String(i + 1).padStart(2, "0")}</b><em style="font-style:normal"><i style="background:${g.color}"></i>${esc(g.name)}</em><span>${cnt[g.id] || 0} notes</span></button>`).join("");
     fl.querySelectorAll(".rw").forEach(b => b.onclick = () => { fl.classList.remove("on"); if (b.dataset.h) { $("#gcard").classList.remove("on"); flyHome(); } else gcard(b.dataset.g); });
   }
   const openFloors = () => { if (fl.classList.contains("on")) { fl.classList.remove("on"); return; } closePanel(); $("#gcard").classList.remove("on"); floors(); fl.classList.add("on"); };
@@ -4956,7 +5030,7 @@ const TPL = [["Quyết định", "ghi rõ lựa chọn và vì sao", "Quyết đ
 try { const sv = ls.get("sb_view", "uni"); if (sv === "jour" || sv === "map") setTimeout(() => { if (view === "uni") setView(sv); }, 3400); } catch (e) {}
 
 /* ===== v15 LAB ===== */
-const WN_VER = "31";
+const WN_VER = "32";
 /* ---- đọc tập trung ---- */
 let rdOn = false, rdT = 0;
 function lessonList() { const a = [...(brain.lessons || [])]; if (brain.lesson && !a.some(l => l.date === brain.lesson.date)) a.unshift(brain.lesson); return a.filter(l => l && l.title).sort((x, y) => String(y.date).localeCompare(String(x.date))); }
@@ -5038,7 +5112,9 @@ function wkMount() {
 /* ---- có gì mới ---- */
 function openWN() {
   let el = $("#wn"); if (!el) { el = document.createElement("div"); el.id = "wn"; el.setAttribute("role", "dialog"); document.body.appendChild(el); }
-  const F = [["▣", "Công tắc 2D | 3D", "Nút 2D (bảng điều khiển) và 3D (vũ trụ các ý) luôn nằm ở đầu trang chủ và ở thanh dưới vũ trụ. Một chạm là chuyển.", () => window.openHome && window.openHome()],
+  const F = [["?", "Hướng dẫn dùng ngay trong app", "Nút Hướng dẫn trên đầu trang chủ: nhịp 5 phút mỗi ngày, ghi vào ô nào, học thế nào, xem não hiểu anh ra sao, cách dùng ChatGPT. Mỗi bước có nút Thử ngay.", () => window.openGuide && window.openGuide()],
+    ["✎", "Ô trên cùng có 2 chế độ", "Chọn rõ Hỏi não hoặc Ghi ý vào não, Enter làm đúng việc đã chọn. Hết nhầm giữa hỏi và ghi.", () => window.__hq && window.__hq.set("note")],
+    ["▣", "Công tắc 2D | 3D", "Nút 2D (bảng điều khiển) và 3D (vũ trụ các ý) luôn nằm ở đầu trang chủ và ở thanh dưới vũ trụ. Một chạm là chuyển.", () => window.openHome && window.openHome()],
     ["◑", "Chọn Claude hoặc ChatGPT ngay trong ô hỏi", "Dưới ô hỏi có thanh “Trả lời bằng: Claude | ChatGPT”. Nút hỏi đổi thành “Hỏi Claude” hoặc “Hỏi ChatGPT”, câu trả lời ghi rõ AI nào trả lời.", () => window.openHome && window.openHome()],
     ["✍", "Nhật ký công việc ngày · tuần · tháng", "Ngay dưới ô hỏi trên trang chủ: xong việc nào gõ một dòng (Đã làm, Kết quả, Vướng mắc, Ý tưởng). Tab Tuần và Tháng tự gom nhật ký và việc To-do đã xong; bấm “AI tổng kết” là có bản báo cáo kèm 3 ưu tiên. Phím J.", () => window.openWj && window.openWj("d")],
     ["◑", "Hỏi não bằng ChatGPT", "Chọn Claude hoặc ChatGPT ngay cạnh ô hỏi. Câu trả lời hiện ngay trên trang chủ, không phải chuyển màn hình. ChatGPT dùng khoá API OpenAI của anh, chạy ở app online.", () => window.openOai && window.openOai()],
@@ -5064,8 +5140,8 @@ function openWN() {
     ["☑", "Việc hôm nay + bản tin", "Việc nhỏ của bài học và 7 trụ cột gom thành một danh sách tick. Nút ▶ ở đầu Today đọc bản tin sáng.", () => { setTab("hom-nay"); if (MOB) $("#panel").classList.add("open"); setTimeout(() => goCard("#ahCard"), 100); }],
     ["🔬", "Phòng nghiên cứu", "Thẻ đợt nghiên cứu lớn với 3 phát hiện nổi bật, lọc kiến thức tuần này, giờ chạy đợt tới.", () => { setTab("nghien-cuu"); if (MOB) $("#panel").classList.add("open"); setTimeout(() => { const c = $("#wkHero") || $("#v-nghien-cuu"); if (c) c.scrollIntoView({ behavior: "smooth" }); }, 250); }],
     ["✎", "Mẫu ghi nhanh", "Chip ✎ Mẫu cạnh hàng thiên hà: Quyết định, Bài học, Câu hỏi, Biết ơn.", () => { const b = document.querySelector(".tplb"); if (b) b.click(); setTimeout(() => capT.focus(), 100); }]];
-  el.innerHTML = `<div class="wb"><div class="kicker"><span>CÓ GÌ MỚI · BẢN 22</span><span style="color:var(--faint)">${fmtD(vnDate())}</span></div><h2>Bộ não vừa lên một tầng mới</h2><p class="wd">Bấm “Thử” ở mỗi mục để mở ngay. Lúc nào cũng mở lại được bằng ⌘K → “Có gì mới”, hoặc phím <b>?</b>.</p>
-    <div class="wg">${F.map((f, i) => `<div class="wc"><i>${f[0]}</i><b>${esc(f[1])}</b><p>${esc(f[2])}</p><button type="button" data-i="${i}">Thử →</button></div>`).join("")}</div>
+  el.innerHTML = `<div class="wb"><div class="kicker"><span>CÓ GÌ MỚI · BẢN 23</span><span style="color:var(--faint)">${fmtD(vnDate())}</span></div><h2>Bộ não vừa lên một tầng mới</h2><p class="wd">Bấm “Thử” ở mỗi mục để mở ngay. Lúc nào cũng mở lại được bằng ⌘K → “Có gì mới”, hoặc phím <b>?</b>.</p>
+    <div class="wg">${F.slice(0, 4).map((f, i) => `<div class="wc"><i>${f[0]}</i><b>${esc(f[1])}</b><p>${esc(f[2])}</p><button type="button" data-i="${i}">Thử →</button></div>`).join("")}</div>
     <div class="wf"><small>Phím tắt: E to-do hôm nay · V đổi cách nhìn · ⌘K bảng lệnh · / tìm ý · R ôn tập · W tuần này</small><button type="button" data-x="1">Đã hiểu</button></div></div>`;
   const close = () => { el.classList.remove("on"); ls.set("sb_wn", WN_VER); };
   el.querySelector("[data-x]").onclick = close; el.onclick = e => { if (e.target === el) close(); };
@@ -5073,7 +5149,7 @@ function openWN() {
   el.classList.add("on");
 }
 addEventListener("keydown", e => { if (e.key === "?" && !e.metaKey && !e.ctrlKey) { const tg = (e.target.tagName || "").toLowerCase(); if (tg === "input" || tg === "textarea") return; const w = $("#wn"); if (w && w.classList.contains("on")) w.classList.remove("on"); else openWN(); } });
-{ const o = cmdsExtra; cmdsExtra = () => [...o(), ["Xem", "✦", "Có gì mới (bản 22)", "?", () => openWN()], ["Làm ngay", "📖", "Đọc bài học tập trung", "", () => { if (brain.lesson) openReader(brain.lesson); else toast("Chưa có bài học hôm nay."); }], ["Xem", "▦", "Lịch thói quen 8 tuần", "", () => { setTab("nghien-cuu"); setTimeout(() => { const c = $("#habCard"); if (c) c.scrollIntoView({ behavior: "smooth" }); }, 200); }]]; }
+{ const o = cmdsExtra; cmdsExtra = () => [...o(), ["Xem", "✦", "Có gì mới (bản 23)", "?", () => openWN()], ["Làm ngay", "📖", "Đọc bài học tập trung", "", () => { if (brain.lesson) openReader(brain.lesson); else toast("Chưa có bài học hôm nay."); }], ["Xem", "▦", "Lịch thói quen 8 tuần", "", () => { setTab("nghien-cuu"); setTimeout(() => { const c = $("#habCard"); if (c) c.scrollIntoView({ behavior: "smooth" }); }, 200); }]]; }
 setTimeout(() => { try { if (ls.get("sb_wn", "") !== WN_VER && !document.querySelector("#morn.on") && !$("#pw") ) openWN(); } catch (e) {} }, 5200);
 
 /* ===== v16: giọng đọc tự nhiên + Claude ở mọi link + "Nếu là tôi" ===== */
@@ -5427,7 +5503,7 @@ document.addEventListener("visibilitychange", () => {
     <div id="hNx"></div>
     <div class="hst" id="hSt"></div><div class="hg" id="hG"></div>
     <section class="hfe" id="hFe" aria-label="Tất cả tính năng"></section>
-    <footer class="hf"><label><input type="checkbox" id="hAuto"> Mở app là vào trang này</label><span>Phím H: trang chủ · Esc: đóng</span></footer></div>`;
+    <footer class="hf"><label><input type="checkbox" id="hAuto"> Mở app là vào trang này</label><span>H trang chủ · J nhật ký · E to-do · ⌘K tìm mọi thứ</span></footer></div>`;
   document.body.appendChild(el);
   { const b = el.querySelector("#hSync"); if (b) b.onclick = e => { e.stopPropagation(); try { syncAll(true); } catch (err) {} }; }
   const DOW = ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
@@ -5458,7 +5534,7 @@ document.addEventListener("visibilitychange", () => {
       + tile("srs", "#b48cff", due ? 0 : 1, `${due}`, due ? "Thẻ cần ôn" : "Đã ôn xong")
       + tile("me", "#ff8fb6", me.pc, `${Math.round(me.pc * 100)}%`, "Bộ não hiểu anh");
     const mins = L ? Math.max(2, Math.round(String(L.idea || "").split(/\s+/).length / 180) + 1) : 0;
-    const les = L ? `<div class="hc c-les"><div class="kk"><span>${lt ? "Bài học hôm nay" : "Bài học gần nhất · " + fmtD(L.date)}</span><span>${mins} phút đọc</span></div><h2>${esc(L.title)}</h2><p class="cl3">${esc(String(L.idea || "").replace(/\s+/g, " ").slice(0, 420))}</p><div class="hb"><button type="button" class="p" data-h="read">Đọc tập trung</button><button type="button" data-h="today:#lessonCard">Mở trong Today</button>${lt ? "" : "<span>Bài hôm nay đang được soạn.</span>"}</div></div>`
+    const les = L ? `<div class="hc c-les"><div class="kk"><span>${lt ? "Bài học hôm nay" : "Bài học gần nhất · " + fmtD(L.date)}</span><span>${mins} phút đọc</span></div><h2>${esc(L.title)}</h2><p class="cl3">${esc(String(L.idea || "").replace(/\s+/g, " ").slice(0, 420))}</p><div class="hb"><button type="button" class="p" data-h="read">Đọc tập trung</button><button type="button" data-h="today:#lessonCard">Xem trong vũ trụ</button>${lt ? "" : "<span>Bài hôm nay đang được soạn.</span>"}</div></div>`
       : `<div class="hc c-les"><div class="kk"><span>Bài học hôm nay</span></div><h2>Bài hôm nay đang được soạn</h2><p>Bài sẽ hiện ở đây khi sẵn sàng. Trong lúc chờ, anh có thể ghi một ý hoặc ôn thẻ cũ.</p><div class="hb"><button type="button" data-h="today:#lessonCard">Mở Today</button></div></div>`;
     const tsk = `<div class="hc c-tsk"><div class="kk"><span>Việc hôm nay</span><span>${ckD}/${ckN}</span></div><div class="pb"><b style="width:${ckN ? Math.round(ckD / ckN * 100) : 0}%"></b></div><ul class="tl">${it.slice(0, 8).map(x => `<li class="${x.done ? "d" : ""}" data-h="today:${esc(x.go || "#ckCard")}"><i>${x.done ? "✓" : ""}</i><span>${esc(x.t)}</span></li>`).join("") || `<li data-h="today:#ckCard"><i></i><span>Mở checklist hôm nay</span></li>`}</ul></div>`;
     const vc = voc ? `<div class="hc c-voc hk" data-h="today:#vocCard"><div class="kk"><span>Từ tiếng Việt hôm nay</span></div><h3>${esc(voc.t)}${voc.h ? ` <span style="font-weight:300;opacity:.6">${esc(voc.h)}</span>` : ""}</h3><p class="cl3">${esc(voc.n || "")}</p></div>` : `<div class="hc c-voc hk" data-h="srs"><div class="kk"><span>Ôn tập</span></div><div class="big">${due}</div><p>thẻ cần ôn hôm nay</p></div>`;
@@ -5498,6 +5574,7 @@ document.addEventListener("visibilitychange", () => {
       ["✦", "Vũ trụ 3D", "Toàn bộ ý của anh thành thiên hà", () => { close(); if (view !== "uni") setView("uni"); }],
       ["◍", "Bản đồ ý", "Mạng lưới 2D, tìm và phóng to", () => { close(); setView("map"); }],
       ["⌁", "Hành trình", "Dòng thời gian theo ngày", () => { close(); setView("jour"); }],
+      [(window.__ico||{}).help || "?", "Hướng dẫn dùng", "Nhịp mỗi ngày, ghi vào đâu, học và hiểu não", () => window.openGuide && window.openGuide(), 1],
       ["◐", "Sáng / tối", "Đổi nền sáng hoặc tối cho các bảng", () => { window.sbMode(); feat($("#hFq") ? $("#hFq").value : ""); }, 1],
       ["✧", "Có gì mới", "Các tính năng mới thêm gần đây", () => openWN()]]]
   ];
@@ -6464,7 +6541,7 @@ document.addEventListener("visibilitychange", () => {
     let mo = document.getElementById("hMore");
     if (!mo) {
       mo = document.createElement("details"); mo.id = "hMore"; mo.className = "hmore";
-      mo.innerHTML = `<summary><span><b>Xem thêm</b><small>Số liệu hôm nay · Bức tranh của anh · Não đang học gì · Từ tiếng Việt, Về anh, ý ghi gần đây</small></span><i aria-hidden="true">⌄</i></summary><div class="hmb"><div class="hg hgx" id="hGx"></div></div>`;
+      mo.innerHTML = `<summary><span><b>Hiểu não của anh</b><small>Não lớn lên ra sao · 5 thiên hà · Đang học gì, nhớ được bao nhiêu · Từ vựng, Về anh, ý ghi gần đây</small></span><i aria-hidden="true">⌄</i></summary><div class="hmb"><div class="hg hgx" id="hGx"></div></div>`;
       mo.addEventListener("toggle", () => { if (mo.open) { try { window.__infog && window.__infog.render(); } catch (e) {} copyCards(true); } });
     }
     if (mo.parentNode !== hw || mo.nextElementSibling !== ft) hw.insertBefore(mo, ft || null);
@@ -6532,6 +6609,9 @@ document.addEventListener("visibilitychange", () => {
     expand: SV('<path d="M14 4h6v6M10 20H4v-6M20 4l-6.5 6.5M4 20l6.5-6.5"/>'),
     ask: SV('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/><path d="M9.8 8.2a2.3 2.3 0 1 1 3.2 2.1c-.6.3-1 .8-1 1.4"/><path d="M12 14h.01"/>')
   };
+  ICO.pen = SV('<path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>');
+  ICO.help = SV('<circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5"/><path d="M12 16.6h.01"/>');
+  ICO.brain = SV('<path d="M9 4.5a3 3 0 0 0-3 3v.3A3 3 0 0 0 4.5 13a3 3 0 0 0 2 4.8A3 3 0 0 0 12 19V5.6A2.6 2.6 0 0 0 9 4.5z"/><path d="M15 4.5a3 3 0 0 1 3 3v.3A3 3 0 0 1 19.5 13a3 3 0 0 1-2 4.8A3 3 0 0 1 12 19"/>');
   window.__ico = ICO;
   /* ---------- gọn: bỏ "Nếu là tôi", "Giao diện gọn", checklist cũ ---------- */
   window.__askPersona = false; try { ls.set("sb_persona", 0); } catch (e) {}
@@ -6658,15 +6738,29 @@ document.addEventListener("visibilitychange", () => {
     if (v === "gpt" && inClaude()) toast("ChatGPT trả lời ở app online. Ở bản trong Claude này em vẫn trả lời bằng Claude.", 4200);
     else toast(v === "gpt" ? "Hỏi não sẽ trả lời bằng ChatGPT." : "Hỏi não sẽ trả lời bằng Claude.", 1600);
   }
+  /* v32: ô trên cùng có 2 chế độ rõ ràng: Hỏi não | Ghi ý vào não */
+  let hqMode = ls.get("sb_hqm", "ask") === "note" ? "note" : "ask";
+  function setHqMode(m) { hqMode = m === "note" ? "note" : "ask"; ls.set("sb_hqm", hqMode); engChip(); const ta = $("#hqT"); if (ta) ta.focus(); }
+  function hqModeUI() {
+    const f = $("#hq"); if (!f) return;
+    let m = f.querySelector(".hqm");
+    if (!m) { m = document.createElement("div"); m.className = "hqm"; m.innerHTML = `<div class="hqmt" role="tablist" aria-label="Ô này dùng để"><button type="button" role="tab" data-hm="ask">${ICO.ask}Hỏi não</button><button type="button" role="tab" data-hm="note">${ICO.pen}Ghi ý vào não</button></div><span class="hmt"></span>`; m.addEventListener("click", e => { const b = e.target.closest("[data-hm]"); if (!b) return; e.preventDefault(); setHqMode(b.dataset.hm); }); f.insertBefore(m, f.firstChild); }
+    m.querySelectorAll("[data-hm]").forEach(b => { const on = b.dataset.hm === hqMode; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    const t = hqMode === "ask" ? "Não trả lời dựa trên chính những gì anh đã ghi" : "Tối nay não tự xếp ý vào đúng thiên hà và học từ nó";
+    const sp = m.querySelector(".hmt"); if (sp.textContent !== t) sp.textContent = t;
+    f.dataset.mode = hqMode;
+  }
+  window.__hq = { set: setHqMode };
   function engChip() {
     const f = $("#hq"), qb = f && f.querySelector(".hqb"); if (!qb) return;
     const old = qb.querySelector(".heng"); if (old) old.remove();
     let g = qb.querySelector(".aseg");
     if (!g) { g = document.createElement("div"); g.className = "aseg"; g.addEventListener("click", asegClick); qb.insertBefore(g, qb.firstChild); }
     const h = asegH(); if (g.dataset.h !== h) { g.innerHTML = h; g.dataset.h = h; }
-    const eff = effGpt() ? "ChatGPT" : "Claude", sb = f.querySelector('button[type="submit"]'), ta = $("#hqT");
-    if (sb) { sb.innerHTML = `Hỏi ${eff}`; sb.dataset.e = effGpt() ? "gpt" : "claude"; }
-    if (ta) ta.placeholder = innerWidth < 600 ? `Hỏi ${eff}, hoặc ghi một ý…` : `Hỏi ${eff} về bộ não của anh, hoặc ghi một ý vừa nghĩ ra…`;
+    const eff = effGpt() ? "ChatGPT" : "Claude", sb = f.querySelector('button[type="submit"]'), ta = $("#hqT"), note = hqMode === "note";
+    hqModeUI();
+    if (sb) { sb.innerHTML = note ? `${ICO.pen}Ghi vào não` : `Hỏi ${eff}`; sb.dataset.e = note ? "note" : effGpt() ? "gpt" : "claude"; }
+    if (ta) ta.placeholder = note ? (innerWidth < 600 ? "Một ý, quyết định, điều vừa học…" : "Ghi một ý, một quyết định hay điều vừa học… Enter để lưu") : (innerWidth < 600 ? `Hỏi ${eff} về những gì anh đã ghi…` : `Hỏi ${eff} về những gì anh đã ghi… ví dụ: Tuần này tôi nghĩ nhiều nhất về điều gì?`);
     const h3 = document.querySelector(".askHero"); if (h3) { let s3 = h3.querySelector(".aseg"); if (!s3) { s3 = document.createElement("div"); s3.className = "aseg"; s3.addEventListener("click", asegClick); const k = h3.querySelector(".kicker"); (k || h3.firstChild).insertAdjacentElement("afterend", s3); } if (s3.dataset.h !== h) { s3.innerHTML = h; s3.dataset.h = h; } const ab = $("#askBtn"); if (ab) ab.textContent = `Hỏi ${eff}`; }
   }
   let ansOn = false, ansU0 = 0, ansRaf = 0;
@@ -6710,8 +6804,9 @@ document.addEventListener("visibilitychange", () => {
   }
   function hookHq() {
     const f = $("#hq"), ta = $("#hqT"); if (!f || f.dataset.v30) return; f.dataset.v30 = 1;
-    f.addEventListener("submit", e => { e.preventDefault(); e.stopImmediatePropagation(); homeAsk(); }, true);
-    ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.metaKey && !e.ctrlKey && !e.isComposing) { e.preventDefault(); e.stopImmediatePropagation(); homeAsk(); } }, true);
+    const go = () => { if (hqMode === "note") { const sv = $("#hqSave"); if (sv && ta.value.trim()) sv.click(); else ta.focus(); } else homeAsk(); };
+    f.addEventListener("submit", e => { e.preventDefault(); e.stopImmediatePropagation(); go(); }, true);
+    ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.metaKey && !e.ctrlKey && !e.isComposing) { e.preventDefault(); e.stopImmediatePropagation(); go(); } }, true);
   }
 
   /* ---------- NHẬT KÝ CÔNG VIỆC ---------- */
@@ -7008,8 +7103,89 @@ ${prev && prev.t ? `\nTỔNG KẾT KỲ TRƯỚC (để so sánh, đừng chép 
   { const o = window.closeHome; if (o) window.closeHome = (...a) => { const r = o(...a); setTimeout(dswSync, 30); return r; }; }
   setInterval(dswSync, 1500);
 
+  /* ---------- v32: HƯỚNG DẪN DÙNG ---------- */
+  const GD = [
+    ["start", "Bắt đầu", `<p class="gl">Second Brain là <b>bộ não thứ hai</b> của anh. Anh <b>nạp</b> vào (ý, nhật ký, việc cần làm), não <b>tự học</b> mỗi đêm và soạn bài cho anh mỗi sáng, rồi anh <b>hỏi lại</b> nó bất cứ lúc nào.</p>
+      <div class="gflow">${[["1", "Nạp", "Ghi ý, nhật ký, to-do"], ["2", "Não tự học", "Mỗi đêm đọc ý mới, cập nhật hồ sơ về anh"], ["3", "Học", "8:00 có bài mới, ôn thẻ nhớ"], ["4", "Hiểu và hỏi", "Hỏi Claude hoặc ChatGPT, xem tiến bộ"]].map(x => `<div><b>${x[0]}</b><strong>${x[1]}</strong><span>${x[2]}</span></div>`).join("")}</div>
+      <h4>Màn hình chính có gì (từ trên xuống)</h4>
+      <ol class="gsteps"><li><b>Ô trên cùng</b>: chọn <em>Hỏi não</em> hoặc <em>Ghi ý vào não</em>, gõ rồi Enter.<button data-try="note">Thử ghi một ý</button></li>
+      <li><b>Nhật ký công việc</b>: xong việc nào gõ một dòng.<button data-try="wj">Mở nhật ký</button></li>
+      <li><b>To-do 4 ô</b>: việc hôm nay theo mức khẩn và quan trọng.<button data-try="todo">Mở To-do</button></li>
+      <li><b>Bài học hôm nay</b>: đọc 2 phút.<button data-try="lesson">Đọc bài</button></li>
+      <li><b>Tất cả tính năng</b> và <b>Hiểu não của anh</b> ở cuối trang.<button data-try="more">Xem</button></li></ol>
+      <p class="gtip">Nút <b>2D | 3D</b> góc trên bên phải: 2D là bảng làm việc này, 3D là vũ trụ các ý để ngắm và khám phá liên kết.</p>`],
+    ["day", "Nhịp mỗi ngày", `<p class="gl">Chỉ cần khoảng <b>5 phút mỗi ngày</b>, chia vào 4 lúc:</p>
+      <div class="gtime">${[["Sáng", "2 phút", "Đọc <b>Bài học hôm nay</b> và làm <em>việc nhỏ</em> đi kèm. Ôn vài thẻ nhớ nếu có.", "lesson", "Đọc bài"], ["Đầu giờ làm", "1 phút", "Đổ việc vào <b>To-do</b>: ô 1 Làm ngay, ô 2 Lên lịch, ô 3 Giao việc, ô 4 Loại bỏ.", "todo", "Mở To-do"], ["Trong ngày", "vài giây mỗi lần", "Xong việc nào gõ <b>một dòng nhật ký</b>. Nảy ý gì thì <b>Ghi ý vào não</b>.", "wj", "Ghi nhật ký"], ["Tối", "1 phút", "Hỏi não một câu, ví dụ: <em>Hôm nay tôi học được gì?</em> Đêm nay não đọc các ý mới và soạn bài sáng mai.", "ask", "Hỏi não"], ["Cuối tuần, cuối tháng", "3 phút", "Nhật ký → <b>Tuần</b> hoặc <b>Tháng</b> → <b>AI tổng kết</b>. Viết vài dòng tự nhận xét, nhận 3 ưu tiên cho kỳ tới.", "wjw", "Tổng kết tuần"]].map(x => `<div class="gt"><div><b>${x[0]}</b><small>${x[1]}</small></div><p>${x[2]}</p><button data-try="${x[3]}">${x[4]}</button></div>`).join("")}</div>`],
+    ["input", "Nạp vào não", `<p class="gl">Không biết ghi vào đâu? Theo bảng này:</p>
+      <div class="gtab">${[["Một suy nghĩ, quyết định, điều vừa học", "Ô trên cùng → <b>Ghi ý vào não</b>", "note"], ["Việc vừa làm xong, kết quả, chỗ vướng", "<b>Nhật ký công việc</b>", "wj"], ["Việc cần làm (hôm nay, tuần, tháng)", "<b>To-do</b> → chọn ô 1–4", "todo"], ["Điều về chính anh: thói quen, giá trị, cách nghĩ", "<b>Về tôi</b>: 3 câu phỏng vấn mỗi ngày", "me"], ["Ảnh chụp, giọng nói", "Vũ trụ 3D → ô ghi dưới cùng (nút ảnh, micro)", "3d"]].map(x => `<div><span>${x[0]}</span><span>${x[1]}</span><button data-try="${x[2]}">Mở</button></div>`).join("")}</div>
+      <p class="gtip">Mẹo ghi để não hiểu tốt: mỗi lần <b>một ý</b>, viết như nói với chính mình, có <b>vì sao</b>. Ví dụ: “Dồn ngân sách Q1 cho độ phủ, vì tăng trưởng đến từ khách mới.”</p>`],
+    ["learn", "Học", `<ol class="gsteps"><li><b>Bài học hôm nay</b>: 8:00 mỗi sáng có bài mới theo lộ trình. Bấm <em>Đọc tập trung</em>, đọc xong bấm đã học.<button data-try="lesson">Đọc bài</button></li>
+      <li><b>Lộ trình học</b>: 6 chủ đề, đi từ nền tảng tới nâng cao. Bài mỗi sáng là bước tiếp theo.<button data-try="paths">Xem lộ trình</button></li>
+      <li><b>Ôn tập</b> (phím R): thẻ nhớ hiện đúng lúc anh sắp quên. Mỗi ngày vài thẻ là đủ.<button data-try="srs">Ôn ngay</button></li>
+      <li><b>7 trụ cột</b> và <b>Từ tiếng Việt</b>: bài ngắn cho sức khoẻ, cảm xúc, quan hệ… và một từ đẹp mỗi ngày (trong vũ trụ 3D, mục Hôm nay).<button data-try="today">Mở mục Hôm nay</button></li></ol>
+      <p class="gtip">Thứ Tư hằng tuần não tự đi nghiên cứu sâu một chủ đề và thêm kiến thức mới vào thiên hà Học &amp; ý tưởng.</p>`],
+    ["know", "Hiểu não", `<ol class="gsteps"><li><b>Hiểu não của anh</b> (cuối trang chủ): não lớn lên 30 ngày, 5 thiên hà, lịch học 20 tuần, 7 trụ cột, chủ đề anh nghĩ nhiều, tiến độ học và độ nhớ.<button data-try="more">Mở</button></li>
+      <li><b>Vũ trụ 3D</b>: mỗi chấm là một ý, 5 thiên hà là 5 mảng đời anh, sợi sáng là liên kết. Bấm một chấm để đọc ý và các ý liên quan.<button data-try="3d">Vào 3D</button></li>
+      <li><b>Về tôi</b>: não hiểu anh bao nhiêu phần trăm, và hồ sơ tư duy (nguyên tắc, giá trị, điểm mù). Chỗ nào sai thì sửa, não học lại theo ý anh.<button data-try="me">Mở Về tôi</button></li>
+      <li><b>Tổng kết tuần, tháng</b> trong nhật ký cho anh thấy mình đã làm được gì.<button data-try="wjw">Xem tuần này</button></li></ol>`],
+    ["ai", "Claude hay ChatGPT", `<p class="gl">Dưới ô hỏi có thanh <b>Trả lời bằng: Claude | ChatGPT</b>. Cả hai đều đọc cùng dữ liệu não của anh.</p>
+      <ol class="gsteps"><li><b>Claude</b>: có sẵn khi mở trong Claude. Ở app online cần khoá ANTHROPIC_KEY trong Apps Script.</li>
+      <li><b>ChatGPT</b>: chạy ở app online. Lấy khoá ở platform.openai.com/api-keys (tính tiền theo lượt dùng, khác gói ChatGPT Plus), bấm nút <b>chìa khoá</b> cạnh thanh chọn, dán khoá, <em>Kiểm tra</em>, <em>Lưu</em>. Mỗi máy dán một lần, khoá chỉ nằm trên máy đó.<button data-try="oai">Dán khoá</button></li>
+      <li>Câu trả lời hiện ngay dưới ô hỏi, có nhãn <em>Claude trả lời</em> hoặc <em>ChatGPT trả lời</em>. Bấm <em>Mở cả cuộc trò chuyện</em> để hỏi tiếp nhiều lượt.</li></ol>`],
+    ["keys", "Mẹo và phím tắt", `<div class="gkeys">${[["H", "Trang chủ 2D"], ["J", "Nhật ký công việc"], ["E", "To-do hôm nay"], ["R", "Ôn tập thẻ nhớ"], ["⌘K / Ctrl K", "Bảng lệnh: tìm mọi tính năng và ý"], ["/", "Tìm một ý trong não"], ["V", "Đổi cách nhìn trong vũ trụ"], ["?", "Có gì mới"], ["Esc", "Đóng bảng đang mở"]].map(x => `<div><kbd>${x[0]}</kbd><span>${x[1]}</span></div>`).join("")}</div>
+      <h4>Đồng bộ và an toàn</h4><ul class="gul"><li>Dữ liệu nằm trong Google Drive của anh. Chấm cạnh chữ Second Brain: <b>xanh</b> là đã đồng bộ, <b>đỏ</b> là có lỗi (bấm vào để thử lại). Mất mạng thì ghi chú vẫn giữ trên máy và tự gửi sau.</li><li>App online (anhtuanxiaoxiao.github.io/second-brain) cài lên điện thoại như một ứng dụng: Safari → Chia sẻ → Thêm vào màn hình chính.</li><li>Mở lại hướng dẫn này bất cứ lúc nào bằng nút <b>?</b> trên đầu trang chủ.</li></ul>`]
+  ];
+  let gel = null, gcur = "start";
+  function openGuide(sec) {
+    if (!gel) {
+      gel = document.createElement("div"); gel.id = "guide"; gel.className = "xov"; gel.setAttribute("role", "dialog"); gel.setAttribute("aria-modal", "true"); gel.setAttribute("aria-label", "Hướng dẫn dùng Second Brain"); document.body.appendChild(gel);
+      gel.addEventListener("click", e => {
+        if (e.target === gel) { closeGuide(); return; }
+        const b = e.target.closest("button"); if (!b) return;
+        if (b.dataset.gx) { closeGuide(); return; }
+        if (b.dataset.gs) { gcur = b.dataset.gs; renderGuide(); const c = gel.querySelector(".gbody"); if (c) c.scrollTop = 0; return; }
+        if (b.dataset.gn) { const i = GD.findIndex(x => x[0] === gcur) + +b.dataset.gn; if (GD[i]) { gcur = GD[i][0]; renderGuide(); gel.querySelector(".gbody").scrollTop = 0; } else closeGuide(); return; }
+        if (b.dataset.try) { closeGuide(); setTimeout(() => tryIt(b.dataset.try), 120); }
+      });
+    }
+    if (sec) gcur = sec; renderGuide(); gel.classList.add("on"); ls.set("sb_guide", 1);
+    setTimeout(() => { const f = gel.querySelector(".gnav .on"); if (f) f.focus(); }, 60);
+  }
+  function closeGuide() { if (gel) gel.classList.remove("on"); }
+  function renderGuide() {
+    const i = GD.findIndex(x => x[0] === gcur), g = GD[i];
+    gel.innerHTML = `<div class="gw"><div class="gh"><div><small>${ICO.help}HƯỚNG DẪN DÙNG SECOND BRAIN</small><h2>${g[1]}</h2></div><button type="button" class="gx" data-gx="1" aria-label="Đóng hướng dẫn">×</button></div>
+      <div class="ggrid"><nav class="gnav" aria-label="Các phần hướng dẫn">${GD.map((x, k) => `<button type="button" data-gs="${x[0]}" class="${x[0] === gcur ? "on" : ""}" aria-current="${x[0] === gcur}"><i>${k + 1}</i>${x[1]}</button>`).join("")}</nav>
+      <div class="gbody">${g[2]}<div class="gft"><span>${i + 1}/${GD.length}</span>${i > 0 ? `<button type="button" data-gn="-1">← Trước</button>` : ""}<button type="button" class="p" data-gn="1">${i < GD.length - 1 ? "Tiếp: " + GD[i + 1][1] + " →" : "Bắt đầu dùng"}</button></div></div></div></div>`;
+    gel.querySelectorAll(".gsteps li").forEach(li => { const sp = document.createElement("span"); [...li.childNodes].forEach(n => { if (!(n.nodeType === 1 && n.matches("button"))) sp.appendChild(n); }); li.insertBefore(sp, li.firstChild); });
+  }
+  function tryIt(k) {
+    const home = () => { if (window.openHome && !document.body.classList.contains("v-home")) window.openHome(); };
+    try {
+      if (k === "note" || k === "ask") { home(); setTimeout(() => setHqMode(k), 150); }
+      else if (k === "wj") wjOpen("d"); else if (k === "wjw") wjOpen("w");
+      else if (k === "todo") window.openEis && window.openEis("d");
+      else if (k === "lesson") { if (brain.lesson && brain.lesson.title) openReader(brain.lesson); else toast("Bài hôm nay đang được soạn, 8:00 sẽ có."); }
+      else if (k === "me") window.openAboutMe && window.openAboutMe();
+      else if (k === "srs") openSrs(); else if (k === "paths") window.openPaths && window.openPaths();
+      else if (k === "oai") openOai();
+      else if (k === "3d") { if (window.closeHome) window.closeHome(); if (view !== "uni") setView("uni"); }
+      else if (k === "today") { if (window.closeHome) window.closeHome(); if (view !== "uni") setView("uni"); setTimeout(() => goTab2("hom-nay"), 200); }
+      else if (k === "more") { home(); setTimeout(() => { const d = document.getElementById("hMore"); if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); } }, 250); }
+    } catch (e) { console.warn("guide", e); }
+  }
+  window.openGuide = openGuide;
+  addEventListener("keydown", e => { if (!gel || !gel.classList.contains("on")) return; if (e.key === "Escape") { e.stopImmediatePropagation(); closeGuide(); } else if (!/input|textarea/i.test(e.target.tagName) && e.key.length === 1) e.stopImmediatePropagation(); }, true);
+  function guideBtn() {
+    const r = document.querySelector("#home .hhr"); if (!r || r.querySelector(".hgd")) return;
+    const b = document.createElement("button"); b.type = "button"; b.className = "hgd"; b.innerHTML = `${ICO.help}<span>Hướng dẫn</span>`; b.setAttribute("aria-label", "Hướng dẫn dùng Second Brain"); b.onclick = e => { e.stopPropagation(); openGuide(); };
+    r.insertBefore(b, r.firstChild);
+  }
+  { const o = cmdsExtra; cmdsExtra = () => [...o(), ["Xem", "?", "Hướng dẫn dùng Second Brain", "", () => openGuide()]]; }
+  if (!ls.get("sb_guide32", 0)) setTimeout(() => { if (!document.querySelector(".xov.on,#wn.on,#pw")) { ls.set("sb_guide32", 1); openGuide("start"); } }, 2600);
+
   /* gắn vào trang chủ */
-  const tick = () => { try { hookHq(); engChip(); mountAns(); homeWj(); place30(); dswSync(); } catch (e) { console.warn("v30", e); } };
+  const tick = () => { try { hookHq(); engChip(); mountAns(); homeWj(); place30(); dswSync(); guideBtn(); } catch (e) { console.warn("v30", e); } };
   { const o = window.openHome; if (o) window.openHome = (...a) => { const r = o(...a); tick(); return r; }; }
   setTimeout(tick, 1000); setTimeout(tick, 2600);
   setInterval(() => { const h = document.getElementById("home"); if (h && h.classList.contains("on")) tick(); if (wjOn() && st.tab === "d" && !st.busy && !el.contains(document.activeElement)) { /* giữ yên khi đang gõ */ } }, 3000);
